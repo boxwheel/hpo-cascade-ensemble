@@ -1,0 +1,437 @@
+{
+  "ic_val_MRR": 0.1745458486263474,
+  "configs": [
+    {
+      "alpha": 0.5,
+      "theta": 159.05050659179688,
+      "n_low_conf": 321,
+      "pct_low_conf": 30.0,
+      "cascade_MRR_val": 0.178519,
+      "delta_MRR_val": 0.003974,
+      "tail_rescue_rate": 0.3432
+    },
+    {
+      "alpha": 0.5,
+      "theta": 128.0630645751953,
+      "n_low_conf": 268,
+      "pct_low_conf": 25.0,
+      "cascade_MRR_val": 0.178106,
+      "delta_MRR_val": 0.00356,
+      "tail_rescue_rate": 0.3655
+    },
+    {
+      "alpha": 0.3,
+      "theta": 128.0630645751953,
+      "n_low_conf": 268,
+      "pct_low_conf": 25.0,
+      "cascade_MRR_val": 0.177856,
+      "delta_MRR_val": 0.00331,
+      "tail_rescue_rate": 0.3034
+    },
+    {
+      "alpha": 0.3,
+      "theta": 159.05050659179688,
+      "n_low_conf": 321,
+      "pct_low_conf": 30.0,
+      "cascade_MRR_val": 0.177742,
+      "delta_MRR_val": 0.003196,
+      "tail_rescue_rate": 0.2781
+    },
+    {
+      "alpha": 0.5,
+      "theta": 84.38172531127933,
+      "n_low_conf": 161,
+      "pct_low_conf": 15.0,
+      "cascade_MRR_val": 0.177552,
+      "delta_MRR_val": 0.003006,
+      "tail_rescue_rate": 0.41
+    },
+    {
+      "alpha": 0.7,
+      "theta": 159.05050659179688,
+      "n_low_conf": 321,
+      "pct_low_conf": 30.0,
+      "cascade_MRR_val": 0.177524,
+      "delta_MRR_val": 0.002978,
+      "tail_rescue_rate": 0.355
+    },
+    {
+      "alpha": 0.7,
+      "theta": 128.0630645751953,
+      "n_low_conf": 268,
+      "pct_low_conf": 25.0,
+      "cascade_MRR_val": 0.177406,
+      "delta_MRR_val": 0.00286,
+      "tail_rescue_rate": 0.3724
+    },
+    {
+      "alpha": 0.5,
+      "theta": 109.12491607666016,
+      "n_low_conf": 214,
+      "pct_low_conf": 20.0,
+      "cascade_MRR_val": 0.177382,
+      "delta_MRR_val": 0.002836,
+      "tail_rescue_rate": 0.377
+    },
+    {
+      "alpha": 0.3,
+      "theta": 84.38172531127933,
+      "n_low_conf": 161,
+      "pct_low_conf": 15.0,
+      "cascade_MRR_val": 0.177096,
+      "delta_MRR_val": 0.00255,
+      "tail_rescue_rate": 0.34
+    },
+    {
+      "alpha": 0.7,
+      "theta": 109.12491607666016,
+      "n_low_conf": 214,
+      "pct_low_conf": 20.0,
+      "cascade_MRR_val": 0.176939,
+      "delta_MRR_val": 0.002394,
+      "tail_rescue_rate": 0.377
+    },
+    {
+      "alpha": 0.7,
+      "theta": 84.38172531127933,
+      "n_low_conf": 161,
+      "pct_low_conf": 15.0,
+      "cascade_MRR_val": 0.176934,
+      "delta_MRR_val": 0.002388,
+      "tail_rescue_rate": 0.41
+    },
+    {
+      "alpha": 0.5,
+      "theta": 183.2219696044922,
+      "n_low_conf": 375,
+      "pct_low_conf": 35.0,
+      "cascade_MRR_val": 0.176833,
+      "delta_MRR_val": 0.002287,
+      "tail_rescue_rate": 0.3264
+    },
+    {
+      "alpha": 0.3,
+      "theta": 109.12491607666016,
+      "n_low_conf": 214,
+      "pct_low_conf": 20.0,
+      "cascade_MRR_val": 0.176832,
+      "delta_MRR_val": 0.002286,
+      "tail_rescue_rate": 0.3197
+    },
+    {
+      "alpha": 0.1,
+      "theta": 84.38172531127933,
+      "n_low_conf": 161,
+      "pct_low_conf": 15.0,
+      "cascade_MRR_val": 0.176766,
+      "delta_MRR_val": 0.002221,
+      "tail_rescue_rate": 0.3
+    },
+    {
+      "alpha": 0.1,
+      "theta": 128.0630645751953,
+      "n_low_conf": 268,
+      "pct_low_conf": 25.0,
+      "cascade_MRR_val": 0.176706,
+      "delta_MRR_val": 0.00216,
+      "tail_rescue_rate": 0.2483
+    },
+    {
+      "alpha": 0.1,
+      "theta": 159.05050659179688,
+      "n_low_conf": 321,
+      "pct_low_conf": 30.0,
+      "cascade_MRR_val": 0.176628,
+      "delta_MRR_val": 0.002082,
+      "tail_rescue_rate": 0.2249
+    },
+    {
+      "alpha": 0.1,
+      "theta": 109.12491607666016,
+      "n_low_conf": 214,
+      "pct_low_conf": 20.0,
+      "cascade_MRR_val": 0.176218,
+      "delta_MRR_val": 0.001672,
+      "tail_rescue_rate": 0.2705
+    },
+    {
+      "alpha": 0.7,
+      "theta": 183.2219696044922,
+      "n_low_conf": 375,
+      "pct_low_conf": 35.0,
+      "cascade_MRR_val": 0.176011,
+      "delta_MRR_val": 0.001465,
+      "tail_rescue_rate": 0.342
+    },
+    {
+      "alpha": 0.3,
+      "theta": 183.2219696044922,
+      "n_low_conf": 375,
+      "pct_low_conf": 35.0,
+      "cascade_MRR_val": 0.175515,
+      "delta_MRR_val": 0.000969,
+      "tail_rescue_rate": 0.2642
+    },
+    {
+      "alpha": 0.7,
+      "theta": 61.18354797363281,
+      "n_low_conf": 107,
+      "pct_low_conf": 10.0,
+      "cascade_MRR_val": 0.175218,
+      "delta_MRR_val": 0.000673,
+      "tail_rescue_rate": 0.3733
+    },
+    {
+      "alpha": 0.5,
+      "theta": 39.81773376464844,
+      "n_low_conf": 54,
+      "pct_low_conf": 5.0,
+      "cascade_MRR_val": 0.175151,
+      "delta_MRR_val": 0.000605,
+      "tail_rescue_rate": 0.2821
+    },
+    {
+      "alpha": 0.3,
+      "theta": 39.81773376464844,
+      "n_low_conf": 54,
+      "pct_low_conf": 5.0,
+      "cascade_MRR_val": 0.175135,
+      "delta_MRR_val": 0.000589,
+      "tail_rescue_rate": 0.2308
+    },
+    {
+      "alpha": 0.1,
+      "theta": 39.81773376464844,
+      "n_low_conf": 54,
+      "pct_low_conf": 5.0,
+      "cascade_MRR_val": 0.175098,
+      "delta_MRR_val": 0.000552,
+      "tail_rescue_rate": 0.1795
+    },
+    {
+      "alpha": 0.5,
+      "theta": 61.18354797363281,
+      "n_low_conf": 107,
+      "pct_low_conf": 10.0,
+      "cascade_MRR_val": 0.17501,
+      "delta_MRR_val": 0.000464,
+      "tail_rescue_rate": 0.36
+    },
+    {
+      "alpha": 0.7,
+      "theta": 39.81773376464844,
+      "n_low_conf": 54,
+      "pct_low_conf": 5.0,
+      "cascade_MRR_val": 0.17486,
+      "delta_MRR_val": 0.000314,
+      "tail_rescue_rate": 0.3077
+    },
+    {
+      "alpha": 0.3,
+      "theta": 61.18354797363281,
+      "n_low_conf": 107,
+      "pct_low_conf": 10.0,
+      "cascade_MRR_val": 0.174723,
+      "delta_MRR_val": 0.000177,
+      "tail_rescue_rate": 0.32
+    },
+    {
+      "alpha": 0.1,
+      "theta": 61.18354797363281,
+      "n_low_conf": 107,
+      "pct_low_conf": 10.0,
+      "cascade_MRR_val": 0.174594,
+      "delta_MRR_val": 4.8e-05,
+      "tail_rescue_rate": 0.2667
+    },
+    {
+      "alpha": 0.5,
+      "theta": 210.9188995361328,
+      "n_low_conf": 428,
+      "pct_low_conf": 40.0,
+      "cascade_MRR_val": 0.174379,
+      "delta_MRR_val": -0.000167,
+      "tail_rescue_rate": 0.311
+    },
+    {
+      "alpha": 0.1,
+      "theta": 183.2219696044922,
+      "n_low_conf": 375,
+      "pct_low_conf": 35.0,
+      "cascade_MRR_val": 0.174285,
+      "delta_MRR_val": -0.000261,
+      "tail_rescue_rate": 0.2073
+    },
+    {
+      "alpha": 0.3,
+      "theta": 210.9188995361328,
+      "n_low_conf": 428,
+      "pct_low_conf": 40.0,
+      "cascade_MRR_val": 0.17425,
+      "delta_MRR_val": -0.000296,
+      "tail_rescue_rate": 0.2536
+    },
+    {
+      "alpha": 0.3,
+      "theta": 237.36499786376953,
+      "n_low_conf": 482,
+      "pct_low_conf": 45.0,
+      "cascade_MRR_val": 0.17413,
+      "delta_MRR_val": -0.000416,
+      "tail_rescue_rate": 0.2308
+    },
+    {
+      "alpha": 0.1,
+      "theta": 237.36499786376953,
+      "n_low_conf": 482,
+      "pct_low_conf": 45.0,
+      "cascade_MRR_val": 0.173853,
+      "delta_MRR_val": -0.000693,
+      "tail_rescue_rate": 0.1795
+    },
+    {
+      "alpha": 0.5,
+      "theta": 237.36499786376953,
+      "n_low_conf": 482,
+      "pct_low_conf": 45.0,
+      "cascade_MRR_val": 0.173624,
+      "delta_MRR_val": -0.000922,
+      "tail_rescue_rate": 0.2949
+    },
+    {
+      "alpha": 0.1,
+      "theta": 210.9188995361328,
+      "n_low_conf": 428,
+      "pct_low_conf": 40.0,
+      "cascade_MRR_val": 0.172974,
+      "delta_MRR_val": -0.001572,
+      "tail_rescue_rate": 0.201
+    },
+    {
+      "alpha": 0.3,
+      "theta": 268.65972900390625,
+      "n_low_conf": 535,
+      "pct_low_conf": 50.0,
+      "cascade_MRR_val": 0.17151,
+      "delta_MRR_val": -0.003036,
+      "tail_rescue_rate": 0.2099
+    },
+    {
+      "alpha": 0.7,
+      "theta": 210.9188995361328,
+      "n_low_conf": 428,
+      "pct_low_conf": 40.0,
+      "cascade_MRR_val": 0.171243,
+      "delta_MRR_val": -0.003303,
+      "tail_rescue_rate": 0.3349
+    },
+    {
+      "alpha": 0.1,
+      "theta": 268.65972900390625,
+      "n_low_conf": 535,
+      "pct_low_conf": 50.0,
+      "cascade_MRR_val": 0.171058,
+      "delta_MRR_val": -0.003488,
+      "tail_rescue_rate": 0.1641
+    },
+    {
+      "alpha": 0.5,
+      "theta": 268.65972900390625,
+      "n_low_conf": 535,
+      "pct_low_conf": 50.0,
+      "cascade_MRR_val": 0.170787,
+      "delta_MRR_val": -0.003759,
+      "tail_rescue_rate": 0.271
+    },
+    {
+      "alpha": 0.7,
+      "theta": 237.36499786376953,
+      "n_low_conf": 482,
+      "pct_low_conf": 45.0,
+      "cascade_MRR_val": 0.170018,
+      "delta_MRR_val": -0.004528,
+      "tail_rescue_rate": 0.3248
+    },
+    {
+      "alpha": 0.1,
+      "theta": 301.56434631347656,
+      "n_low_conf": 589,
+      "pct_low_conf": 55.0,
+      "cascade_MRR_val": 0.169183,
+      "delta_MRR_val": -0.005362,
+      "tail_rescue_rate": 0.1544
+    },
+    {
+      "alpha": 0.3,
+      "theta": 301.56434631347656,
+      "n_low_conf": 589,
+      "pct_low_conf": 55.0,
+      "cascade_MRR_val": 0.169015,
+      "delta_MRR_val": -0.005531,
+      "tail_rescue_rate": 0.2
+    },
+    {
+      "alpha": 0.5,
+      "theta": 301.56434631347656,
+      "n_low_conf": 589,
+      "pct_low_conf": 55.0,
+      "cascade_MRR_val": 0.167577,
+      "delta_MRR_val": -0.006968,
+      "tail_rescue_rate": 0.2596
+    },
+    {
+      "alpha": 0.3,
+      "theta": 345.0210876464844,
+      "n_low_conf": 642,
+      "pct_low_conf": 59.9,
+      "cascade_MRR_val": 0.16754,
+      "delta_MRR_val": -0.007006,
+      "tail_rescue_rate": 0.196
+    },
+    {
+      "alpha": 0.1,
+      "theta": 345.0210876464844,
+      "n_low_conf": 642,
+      "pct_low_conf": 59.9,
+      "cascade_MRR_val": 0.167039,
+      "delta_MRR_val": -0.007507,
+      "tail_rescue_rate": 0.1528
+    },
+    {
+      "alpha": 0.7,
+      "theta": 268.65972900390625,
+      "n_low_conf": 535,
+      "pct_low_conf": 50.0,
+      "cascade_MRR_val": 0.166553,
+      "delta_MRR_val": -0.007993,
+      "tail_rescue_rate": 0.3053
+    },
+    {
+      "alpha": 0.5,
+      "theta": 345.0210876464844,
+      "n_low_conf": 642,
+      "pct_low_conf": 59.9,
+      "cascade_MRR_val": 0.165819,
+      "delta_MRR_val": -0.008727,
+      "tail_rescue_rate": 0.2558
+    },
+    {
+      "alpha": 0.7,
+      "theta": 301.56434631347656,
+      "n_low_conf": 589,
+      "pct_low_conf": 55.0,
+      "cascade_MRR_val": 0.1604,
+      "delta_MRR_val": -0.014146,
+      "tail_rescue_rate": 0.2982
+    },
+    {
+      "alpha": 0.7,
+      "theta": 345.0210876464844,
+      "n_low_conf": 642,
+      "pct_low_conf": 59.9,
+      "cascade_MRR_val": 0.155677,
+      "delta_MRR_val": -0.018869,
+      "tail_rescue_rate": 0.2924
+    }
+  ]
+}
